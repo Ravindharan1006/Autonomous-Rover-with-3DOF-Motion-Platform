@@ -1,0 +1,23 @@
+# Python
+
+**pycache**/ \*.py\[cod\] .venv/ venv/ .env
+
+# IDE / editor
+
+.vscode/ .idea/
+
+# Arduino build artifacts
+
+build/ *.elf *.hex *.bin *.o
+
+# Logs and temporary output
+
+*.log *.tmp *.bak *.csv
+
+# OS files
+
+.DS_Store Thumbs.db desktop.ini
+
+# Large simulation outputs
+
+*.tlog *.bin *.ulg *.bag
