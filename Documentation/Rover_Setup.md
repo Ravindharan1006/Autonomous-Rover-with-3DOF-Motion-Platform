@@ -96,7 +96,7 @@ signal chain.
   ----------------------------------------------------------------------------------------------------------
                          Order Test folder                          Purpose
   ---------------------------- ------------------------------------ ----------------------------------------
-                             1 `Rover/Speed_input_test_oct28/`      Validate the Arduino-to-controller
+                             1 `Rover/Speed_input_test/`      Validate the Arduino-to-controller
                                                                     command path, motor controller and wheel
                                                                     response
 

@@ -14,7 +14,7 @@ Connecting Pixhawk with motor controller
 
 &#x09;
 
-&#x09;1) Speed cmd test (validates the connections, motor controller and the wheel) - [C:\\Users\\iitmd\\Documents\\Autonomous-Rover-with-6DOF-Motion-Platform\\Rover\\Speed\_input\_test\_oct28](C:\\\\Users\\\\iitmd\\\\Documents\\\\Autonomous-Rover-with-6DOF-Motion-Platform\\\\Rover\\\\Speed_input_test_oct28)
+&#x09;1) Speed cmd test (validates the connections, motor controller and the wheel) - [C:\\Users\\iitmd\\Documents\\Autonomous-Rover-with-6DOF-Motion-Platform\\Rover\\Speed\_input\_test](C:\\\\Users\\\\iitmd\\\\Documents\\\\Autonomous-Rover-with-6DOF-Motion-Platform\\\\Rover\\\\Speed_input_test)
 
 &#x09;2) PWM simulate and conversion test (sort the D2 and D9) - [C:\\Users\\iitmd\\Documents\\Autonomous-Rover-with-6DOF-Motion-Platform\\Rover\\PWM\_conversion\_test](C:\\\\Users\\\\iitmd\\\\Documents\\\\Autonomous-Rover-with-6DOF-Motion-Platform\\\\Rover\\\\PWM_conversion_test)
 
