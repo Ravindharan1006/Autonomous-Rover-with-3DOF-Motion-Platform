@@ -1,4 +1,4 @@
-# Autonomous Rover with 6-DOF Motion Platform
+# Autonomous Rover with 3-DOF Motion Platform
 
 An integrated robotics project combining a two-wheel BLDC skid-steering
 rover with a three-actuator motion platform. The rover uses an
@@ -17,7 +17,7 @@ The system consists of two related subsystems:
 1.  **Autonomous rover:** Pixhawk generates left- and right-side motor
     commands. An Arduino Uno R4 reads the PWM signals and interfaces
     with the BLDC motor controllers.
-2.  **6-DOF motion platform:** A Pixhawk/companion-computer MAVLink link
+2.  **3-DOF motion platform:** A Pixhawk/companion-computer MAVLink link
     sends motion commands to an Arduino controller. The Arduino
     calculates three actuator displacements and drives three stepper
     motors.
@@ -148,6 +148,28 @@ Known firmware details from the current implementation:
 
 Check the source code and hardware revision before using these values
 with a different build.
+
+## MATLAB mathematical modelling
+
+The motion-platform subsystem includes a MATLAB model for the three
+controlled platform degrees of freedom:
+
+- Roll
+- Pitch
+- Heave
+
+The model implements inverse kinematics for the three-actuator mechanism,
+individual-axis tests, combined-motion trajectory generation and
+numerical feasibility checks.
+
+See [MATLAB 3-DOF Model](Motion_Platform/MATLAB_3DOF_Model/README.md)
+for the mathematical formulation, assumptions, MATLAB source files,
+validation results and current limitations.
+
+**Model status:** The inverse-kinematics tests have demonstrated
+numerical feasibility for the tested trajectories. The geometry and
+actuator parameters are currently illustrative and require measurement
+and hardware verification. Forward kinematics remains preliminary.
 
 ## Safety
 

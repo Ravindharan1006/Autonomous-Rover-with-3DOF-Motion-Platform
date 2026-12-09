@@ -1,23 +1,40 @@
 # Python
-
-**pycache**/ \*.py\[cod\] .venv/ venv/ .env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
 
 # IDE / editor
-
-.vscode/ .idea/
+.vscode/
+.idea/
 
 # Arduino build artifacts
-
-build/ *.elf *.hex *.bin *.o
+build/
+*.elf
+*.hex
+*.bin
+*.o
 
 # Logs and temporary output
+*.log
+*.tmp
+*.bak
+*.csv
 
-*.log *.tmp *.bak *.csv
+# Keep MATLAB model validation logs
+!Motion_Platform/MATLAB_3DOF_Model/results/logs/*.csv
+
+# MATLAB temporary files
+*.asv
+*.slxc
 
 # OS files
-
-.DS_Store Thumbs.db desktop.ini
+.DS_Store
+Thumbs.db
+desktop.ini
 
 # Large simulation outputs
-
-*.tlog *.bin *.ulg *.bag
+*.tlog
+*.ulg
+*.bag
